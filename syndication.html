@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resyndication | London Engineering Excellence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;600&display=swap');
+
+        :root {
+            --blueprint-blue: #0a0f1e;
+            --accent-cyan: #00f2ff;
+            --tech-gray: #1a1f2e;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--blueprint-blue);
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--blueprint-blue);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--accent-cyan);
+        }
+
+        .glow-text {
+            text-shadow: 0 0 20px rgba(0, 242, 255, 0.4);
+        }
+
+        /* Avoiding card design by using "Schematic Blocks" */
+        .schematic-section {
+            border-left: 1px solid rgba(0, 242, 255, 0.2);
+            position: relative;
+        }
+
+        .schematic-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -5px;
+            width: 9px;
+            height: 9px;
+            background: var(--accent-cyan);
+            border-radius: 50%;
+        }
+
+        .bg-grid {
+            background-image: radial-gradient(rgba(0, 242, 255, 0.05) 1px, transparent 0);
+            background-size: 40px 40px;
+        }
+    </style>
+</head>
+<body class="bg-grid">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-[#0a0f1e]/80 backdrop-blur-md border-b border-cyan-900/30 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <i data-lucide="cpu" class="text-cyan-400 w-8 h-8"></i>
+                <span class="text-2xl font-bold tracking-tighter glow-text">RESYNDICATION</span>
+            </div>
+            <div class="hidden md:flex gap-8 text-sm font-medium tracking-widest uppercase">
+                <a href="#about" class="hover:text-cyan-400 transition-colors">Vision</a>
+                <a href="#expertise" class="hover:text-cyan-400 transition-colors">Expertise</a>
+                <a href="#team" class="hover:text-cyan-400 transition-colors">Team</a>
+                <a href="#leadership" class="hover:text-cyan-400 transition-colors">Leadership</a>
+            </div>
+            <button class="md:hidden text-cyan-400" id="menuBtn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="fixed inset-0 bg-[#0a0f1e] z-[60] flex flex-col items-center justify-center gap-8 text-2xl font-bold hidden">
+        <button class="absolute top-6 right-6 text-cyan-400" id="closeBtn">
+            <i data-lucide="x" class="w-10 h-10"></i>
+        </button>
+        <a href="#about" class="mobile-link">VISION</a>
+        <a href="#expertise" class="mobile-link">EXPERTISE</a>
+        <a href="#team" class="mobile-link">TEAM</a>
+        <a href="#leadership" class="mobile-link">LEADERSHIP</a>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="min-h-screen flex flex-col justify-center px-6 pt-20">
+        <div class="max-w-7xl mx-auto w-full">
+            <div class="inline-block px-3 py-1 border border-cyan-500/50 text-cyan-400 text-xs font-bold tracking-[0.2em] mb-6">
+                ESTABLISHED LONDON MMXXIV
+            </div>
+            <h1 class="text-5xl md:text-8xl font-bold leading-none tracking-tighter mb-8">
+                REDESIGNING THE <br/>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">SYSTEMIC FLOW</span>
+            </h1>
+            <p class="max-w-2xl text-lg md:text-xl text-slate-400 leading-relaxed font-light">
+                Resyndication is a London based multi disciplinary engineering firm. We specialize in the synthesis of structural integrity and automated infrastructure systems. Our focus remains on the future of urban efficiency.
+            </p>
+            <div class="mt-12 flex flex-wrap gap-6">
+                <a href="#apprenticeships" class="px-8 py-4 bg-cyan-500 text-slate-950 font-bold uppercase tracking-widest hover:bg-cyan-400 transition-all">
+                    Join the Program
+                </a>
+                <a href="#expertise" class="px-8 py-4 border border-cyan-500 text-cyan-400 font-bold uppercase tracking-widest hover:bg-cyan-500/10 transition-all">
+                    View Solutions
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Content Path -->
+    <main class="max-w-7xl mx-auto px-6 pb-32">
+        
+        <!-- About Section -->
+        <section id="about" class="schematic-section ml-4 md:ml-12 pl-8 md:pl-16 py-20">
+            <h2 class="text-3xl md:text-5xl font-bold mb-12 tracking-tight">OUR VISION: THE SYNTHESIS</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <div class="space-y-6">
+                    <p class="text-xl text-slate-300">
+                        Engineering is no longer about static structures; it is about living systems. Resyndication was founded to bridge the gap between traditional mechanical engineering and the digital nervous systems of modern cities.
+                    </p>
+                    <p class="text-slate-400">
+                        We operate at the intersection of civil infrastructure and high speed automation. By resyndicating old methodologies with new technology, we create resilient urban environments that adapt to the needs of the 21st century.
+                    </p>
+                </div>
+                <div class="border border-cyan-900/50 bg-cyan-950/10 p-8">
+                    <div class="flex items-center gap-4 mb-4">
+                        <i data-lucide="compass" class="text-cyan-400"></i>
+                        <span class="font-bold tracking-widest text-sm text-cyan-400">CORE METRICS</span>
+                    </div>
+                    <ul class="space-y-4">
+                        <li class="flex justify-between border-b border-cyan-900/30 pb-2">
+                            <span class="text-slate-500">System Efficiency</span>
+                            <span class="text-cyan-400 font-mono">99.98%</span>
+                        </li>
+                        <li class="flex justify-between border-b border-cyan-900/30 pb-2">
+                            <span class="text-slate-500">Renewable Integration</span>
+                            <span class="text-cyan-400 font-mono">100% Target</span>
+                        </li>
+                        <li class="flex justify-between border-b border-cyan-900/30 pb-2">
+                            <span class="text-slate-500">London Site Nodes</span>
+                            <span class="text-cyan-400 font-mono">14 Active</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Expertise Section -->
+        <section id="expertise" class="schematic-section ml-4 md:ml-12 pl-8 md:pl-16 py-20">
+            <h2 class="text-3xl md:text-5xl font-bold mb-12 tracking-tight">ENGINEERING DOMAINS</h2>
+            <div class="space-y-16">
+                <!-- Domain 01 -->
+                <div class="flex flex-col md:flex-row gap-8 items-start">
+                    <span class="text-6xl font-bold text-cyan-900/30 font-mono">01</span>
+                    <div>
+                        <h3 class="text-2xl font-bold text-cyan-400 mb-4">AUTOMATED INFRASTRUCTURE</h3>
+                        <p class="text-slate-400 max-w-2xl">
+                            Designing and maintaining the robotic systems that power London's transit and logistics networks. We focus on zero latency control systems and structural robotics.
+                        </p>
+                    </div>
+                </div>
+                <!-- Domain 02 -->
+                <div class="flex flex-col md:flex-row gap-8 items-start">
+                    <span class="text-6xl font-bold text-cyan-900/30 font-mono">02</span>
+                    <div>
+                        <h3 class="text-2xl font-bold text-cyan-400 mb-4">SUSTAINABLE CIVIL SYSTEMS</h3>
+                        <p class="text-slate-400 max-w-2xl">
+                            Retrofitting historical London structures with modern energy harvesting technologies. Our civil engineering team ensures the past supports a sustainable future.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section id="team" class="schematic-section ml-4 md:ml-12 pl-8 md:pl-16 py-20">
+            <h2 class="text-3xl md:text-5xl font-bold mb-12 tracking-tight">PERSONNEL REGISTRY</h2>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="border-b border-cyan-900/50 text-cyan-400 text-xs tracking-[0.2em] uppercase font-bold">
+                            <th class="py-4 px-2">Operator ID</th>
+                            <th class="py-4 px-2">Name</th>
+                            <th class="py-4 px-2">Designation</th>
+                            <th class="py-4 px-2 hidden md:table-cell">Specialization</th>
+                            <th class="py-4 px-2 text-right">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-sm font-medium">
+                        <tr class="border-b border-cyan-900/20 hover:bg-cyan-400/5 transition-colors">
+                            <td class="py-6 px-2 font-mono text-slate-500 text-xs">RS-002</td>
+                            <td class="py-6 px-2 text-white">ALEX LUU</td>
+                            <td class="py-6 px-2 text-cyan-300">LEAD SYSTEMS ARCHITECT</td>
+                            <td class="py-6 px-2 text-slate-400 hidden md:table-cell">Decentralized Logic & Automation</td>
+                            <td class="py-6 px-2 text-right"><span class="px-2 py-1 bg-cyan-950 text-cyan-400 text-[10px] rounded-sm">ACTIVE</span></td>
+                        </tr>
+                        <tr class="border-b border-cyan-900/20 hover:bg-cyan-400/5 transition-colors">
+                            <td class="py-6 px-2 font-mono text-slate-500 text-xs">RS-009</td>
+                            <td class="py-6 px-2 text-white">SARAH JENKINS</td>
+                            <td class="py-6 px-2 text-cyan-300">STRUCTURAL INTEGRITY LEAD</td>
+                            <td class="py-6 px-2 text-slate-400 hidden md:table-cell">Seismic Resilience Engineering</td>
+                            <td class="py-6 px-2 text-right"><span class="px-2 py-1 bg-cyan-950 text-cyan-400 text-[10px] rounded-sm">ACTIVE</span></td>
+                        </tr>
+                        <tr class="border-b border-cyan-900/20 hover:bg-cyan-400/5 transition-colors">
+                            <td class="py-6 px-2 font-mono text-slate-500 text-xs">RS-014</td>
+                            <td class="py-6 px-2 text-white">MARCUS VANE</td>
+                            <td class="py-6 px-2 text-cyan-300">GRID COORDINATOR</td>
+                            <td class="py-6 px-2 text-slate-400 hidden md:table-cell">Smart Infrastructure Power Routing</td>
+                            <td class="py-6 px-2 text-right"><span class="px-2 py-1 bg-cyan-950 text-cyan-400 text-[10px] rounded-sm">ONSITE</span></td>
+                        </tr>
+                        <tr class="border-b border-cyan-900/20 hover:bg-cyan-400/5 transition-colors">
+                            <td class="py-6 px-2 font-mono text-slate-500 text-xs">RS-021</td>
+                            <td class="py-6 px-2 text-white">ELENA MORETTI</td>
+                            <td class="py-6 px-2 text-cyan-300">ROBOTICS SAFETY LEAD</td>
+                            <td class="py-6 px-2 text-slate-400 hidden md:table-cell">Hardware-Human Interaction Protocols</td>
+                            <td class="py-6 px-2 text-right"><span class="px-2 py-1 bg-cyan-950 text-cyan-400 text-[10px] rounded-sm">ACTIVE</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Apprenticeships Section -->
+        <section id="apprenticeships" class="schematic-section ml-4 md:ml-12 pl-8 md:pl-16 py-20 bg-cyan-400/5">
+            <div class="max-w-3xl">
+                <h2 class="text-3xl md:text-5xl font-bold mb-8 tracking-tight text-cyan-400">APPRENTICESHIPS & TALENT</h2>
+                <p class="text-xl text-slate-300 mb-8">
+                    We are actively seeking the next generation of London based engineers. Our apprenticeship programs are designed to provide hands on experience with cutting edge technology.
+                </p>
+                
+                <div class="space-y-8">
+                    <div class="p-6 border-l-4 border-cyan-500 bg-slate-900/50">
+                        <h4 class="font-bold text-white mb-2 uppercase">L4 Systems Technician Program</h4>
+                        <p class="text-sm text-slate-400 mb-4">Focus on hardware-software integration and automated diagnostics. 36 month rotation across London sites.</p>
+                        <span class="text-xs font-bold text-cyan-400 tracking-tighter uppercase">Applications Open: September 2024</span>
+                    </div>
+
+                    <div class="p-6 border-l-4 border-blue-500 bg-slate-900/50">
+                        <h4 class="font-bold text-white mb-2 uppercase">Civil Synthesis Degree Apprenticeship</h4>
+                        <p class="text-sm text-slate-400 mb-4">A partnership with leading London universities. Earn while you design the future of the city's skyline.</p>
+                        <span class="text-xs font-bold text-blue-400 tracking-tighter uppercase">Entry Requirements: A-Level Maths/Physics</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Leadership / Contact Section -->
+        <section id="leadership" class="schematic-section ml-4 md:ml-12 pl-8 md:pl-16 py-20">
+            <h2 class="text-3xl md:text-5xl font-bold mb-12 tracking-tight">EXECUTIVE LEADERSHIP</h2>
+            <div class="flex flex-col md:flex-row gap-12 items-center">
+                <div class="w-full md:w-1/3 aspect-square bg-slate-800 flex items-center justify-center grayscale hover:grayscale-0 transition-all cursor-crosshair overflow-hidden border border-cyan-900/50">
+                   <img src="james.jpeg" alt="James Thorne" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22100%22 height=%22100%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%231a1f2e%22 stroke-width=%221%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><path d=%22M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2%22></path><circle cx=%2212%22 cy=%227%22 r=%224%22></circle></svg>'">
+                </div>
+                <div class="flex-1 space-y-6">
+                    <div>
+                        <h3 class="text-4xl font-bold uppercase">James Thorne</h3>
+                        <p class="text-cyan-400 font-mono tracking-widest">CHIEF EXECUTIVE OFFICER</p>
+                    </div>
+                    <p class="text-slate-400 leading-relaxed">
+                        With over two decades of experience in global infrastructure, James Thorne leads Resyndication with a vision of radical urban optimization. His work has redefined how we perceive civil engineering in the age of digital dominance.
+                    </p>
+                    
+                    <div class="pt-6 border-t border-cyan-900/30">
+                        <p class="text-xs font-bold text-slate-500 mb-4 uppercase tracking-widest">Direct CEO Correspondence</p>
+                        <div class="flex flex-col gap-3">
+                            <a href="tel:+8613250191771" class="flex items-center gap-3 text-cyan-400 hover:underline">
+                                <i data-lucide="phone" class="w-4 h-4"></i>
+                                <span>+86 132 5019 1771</span>
+                            </a>
+                            <a href="mailto:toyboxreacts@gmail.com" class="flex items-center gap-3 text-cyan-400 hover:underline">
+                                <i data-lucide="mail" class="w-4 h-4"></i>
+                                <span>toyboxreacts@gmail.com</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black py-12 px-6 border-t border-cyan-900/30">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex items-center gap-2">
+                <i data-lucide="cpu" class="text-cyan-400 w-6 h-6"></i>
+                <span class="text-xl font-bold tracking-tighter">RESYNDICATION</span>
+            </div>
+            <div class="text-slate-600 text-xs tracking-widest uppercase">
+                &copy; 2024 Resyndication London. All rights reserved;
+            </div>
+            <div class="flex gap-6 text-slate-400">
+                <a href="#" class="hover:text-cyan-400 transition-colors"><i data-lucide="linkedin"></i></a>
+                <a href="#" class="hover:text-cyan-400 transition-colors"><i data-lucide="twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Mobile Menu Logic
+        const menuBtn = document.getElementById('menuBtn');
+        const closeBtn = document.getElementById('closeBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const links = document.querySelectorAll('.mobile-link');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        });
+
+        const closeMenu = () => {
+            mobileMenu.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        };
+
+        closeBtn.addEventListener('click', closeMenu);
+        links.forEach(link => link.addEventListener('click', closeMenu));
+
+        // Simple scroll reveal effect
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('opacity-0');
+                    entry.target.classList.add('translate-y-0');
+                    entry.target.classList.remove('translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.schematic-section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
